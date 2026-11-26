@@ -1,0 +1,72 @@
+[
+  {
+    "fy": "2020-21",
+    "target_deeptech_capex_opex": 0,
+    "actual_deeptech_capex_opex": 0,
+    "target_deeptech_rd_funding": 0,
+    "actual_deeptech_rd_funding": 0
+  },
+  {
+    "fy": "2021-22",
+    "target_deeptech_capex_opex": 0,
+    "actual_deeptech_capex_opex": 0,
+    "target_deeptech_rd_funding": 0,
+    "actual_deeptech_rd_funding": 0
+  },
+  {
+    "fy": "2022-23",
+    "target_deeptech_capex_opex": 0,
+    "actual_deeptech_capex_opex": 0,
+    "target_deeptech_rd_funding": 0,
+    "actual_deeptech_rd_funding": 0
+  },
+  {
+    "fy": "2023-24",
+    "target_deeptech_capex_opex": 0,
+    "actual_deeptech_capex_opex": 0,
+    "target_deeptech_rd_funding": 0,
+    "actual_deeptech_rd_funding": 0
+  },
+  {
+    "fy": "2024-25",
+    "target_deeptech_capex_opex": 0,
+    "actual_deeptech_capex_opex": 0,
+    "target_deeptech_rd_funding": 0,
+    "actual_deeptech_rd_funding": 0
+  },
+  {
+    "fy": "2025-26",
+    "target_deeptech_capex_opex": 1,
+    "actual_deeptech_capex_opex": null,
+    "target_deeptech_rd_funding": 1,
+    "actual_deeptech_rd_funding": null
+  },
+  {
+    "fy": "2026-27",
+    "target_deeptech_capex_opex": 1,
+    "actual_deeptech_capex_opex": null,
+    "target_deeptech_rd_funding": 1,
+    "actual_deeptech_rd_funding": null
+  },
+  {
+    "fy": "2027-28",
+    "target_deeptech_capex_opex": 1,
+    "actual_deeptech_capex_opex": null,
+    "target_deeptech_rd_funding": null,
+    "actual_deeptech_rd_funding": null
+  },
+  {
+    "fy": "2028-29",
+    "target_deeptech_capex_opex": 1,
+    "actual_deeptech_capex_opex": null,
+    "target_deeptech_rd_funding": null,
+    "actual_deeptech_rd_funding": null
+  },
+  {
+    "fy": "2029-30",
+    "target_deeptech_capex_opex": null,
+    "actual_deeptech_capex_opex": null,
+    "target_deeptech_rd_funding": null,
+    "actual_deeptech_rd_funding": null
+  }
+]

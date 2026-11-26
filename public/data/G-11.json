@@ -1,0 +1,52 @@
+[
+  {
+    "fy": "2020-21",
+    "target_translation_solution": 0,
+    "actual_translation_solution": 0
+  },
+  {
+    "fy": "2021-22",
+    "target_translation_solution": 0,
+    "actual_translation_solution": 0
+  },
+  {
+    "fy": "2022-23",
+    "target_translation_solution": 0,
+    "actual_translation_solution": 0
+  },
+  {
+    "fy": "2023-24",
+    "target_translation_solution": 0,
+    "actual_translation_solution": 0
+  },
+  {
+    "fy": "2024-25",
+    "target_translation_solution": 20,
+    "actual_translation_solution": 20
+  },
+  {
+    "fy": "2025-26",
+    "target_translation_solution": 30,
+    "actual_translation_solution": 0
+  },
+  {
+    "fy": "2026-27",
+    "target_translation_solution": 40,
+    "actual_translation_solution": null
+  },
+  {
+    "fy": "2027-28",
+    "target_translation_solution": 70,
+    "actual_translation_solution": null
+  },
+  {
+    "fy": "2028-29",
+    "target_translation_solution": 100,
+    "actual_translation_solution": null
+  },
+  {
+    "fy": "2029-30",
+    "target_translation_solution": 150,
+    "actual_translation_solution": null
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "fy": "2020-21",
+    "target_services_whatsapp": 0,
+    "actual_services_whatsapp": 0
+  },
+  {
+    "fy": "2021-22",
+    "target_services_whatsapp": 0,
+    "actual_services_whatsapp": 0
+  },
+  {
+    "fy": "2022-23",
+    "target_services_whatsapp": 0,
+    "actual_services_whatsapp": 0
+  },
+  {
+    "fy": "2023-24",
+    "target_services_whatsapp": 0,
+    "actual_services_whatsapp": 0
+  },
+  {
+    "fy": "2024-25",
+    "target_services_whatsapp": 0,
+    "actual_services_whatsapp": 0
+  },
+  {
+    "fy": "2025-26",
+    "target_services_whatsapp": 20,
+    "actual_services_whatsapp": 7
+  },
+  {
+    "fy": "2026-27",
+    "target_services_whatsapp": 20,
+    "actual_services_whatsapp": null
+  },
+  {
+    "fy": "2027-28",
+    "target_services_whatsapp": 40,
+    "actual_services_whatsapp": null
+  },
+  {
+    "fy": "2028-29",
+    "target_services_whatsapp": 40,
+    "actual_services_whatsapp": null
+  },
+  {
+    "fy": "2029-30",
+    "target_services_whatsapp": 40,
+    "actual_services_whatsapp": null
+  }
+]

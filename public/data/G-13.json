@@ -1,0 +1,37 @@
+[
+  {
+    "fy": "2023-24",
+    "target_sso_integrated": null,
+    "actual_sso_integrated": null
+  },
+  {
+    "fy": "2024-25",
+    "target_sso_integrated": null,
+    "actual_sso_integrated": null
+  },
+  {
+    "fy": "2025-26",
+    "target_sso_integrated": 30,
+    "actual_sso_integrated": 0
+  },
+  {
+    "fy": "2026-27",
+    "target_sso_integrated": 50,
+    "actual_sso_integrated": null
+  },
+  {
+    "fy": "2027-28",
+    "target_sso_integrated": 70,
+    "actual_sso_integrated": null
+  },
+  {
+    "fy": "2028-29",
+    "target_sso_integrated": 100,
+    "actual_sso_integrated": null
+  },
+  {
+    "fy": "2029-30",
+    "target_sso_integrated": null,
+    "actual_sso_integrated": null
+  }
+]

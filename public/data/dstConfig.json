@@ -1,0 +1,63 @@
+{
+  "department": "Department of Science and Technology",
+  "shortName": "DST",
+  "vision": "Viksit Gujarat Vision @2047",
+  "canonicalCodes": [
+    "SOF-43",
+    "SOF-42",
+    "SOF-39",
+    "SOF-22_1",
+    "SOF-22_2",
+    "G-20",
+    "G-19",
+    "G-01",
+    "G-02",
+    "G-11",
+    "G-12",
+    "G-13",
+    "G-10",
+    "G-14",
+    "G-18",
+    "G-18_2",
+    "SOF-30",
+    "SOF-30_2",
+    "SOF-14",
+    "SOF-14_2",
+    "SOF-14_3",
+    "SOF-44",
+    "G-16"
+  ],
+  "generatedFiles": [
+    "SOF-43.json",
+    "SOF-42.json",
+    "SOF-39.json",
+    "SOF-22_1.json",
+    "SOF-22_2.json",
+    "G-20.json",
+    "G-19.json",
+    "G-01.json",
+    "G-02.json",
+    "G-11.json",
+    "G-12.json",
+    "G-13.json",
+    "G-10.json",
+    "G-14.json",
+    "G-18.json",
+    "G-18_2.json",
+    "SOF-30.json",
+    "SOF-30_2.json",
+    "SOF-14.json",
+    "SOF-14_2.json",
+    "SOF-14_3.json",
+    "SOF-44.json",
+    "G-16.json"
+  ],
+  "unmappedSheets": [
+    "G-20",
+    "G-16"
+  ],
+  "unmappedColumns": [
+    "SOF-14.target_parks_constructed",
+    "SOF-14.actual_parks_constructed"
+  ]
+}

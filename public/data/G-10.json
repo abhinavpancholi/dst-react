@@ -1,0 +1,42 @@
+[
+  {
+    "fy": "2022-23",
+    "target_gigw_standardized": null,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2023-24",
+    "target_gigw_standardized": null,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2024-25",
+    "target_gigw_standardized": null,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2025-26",
+    "target_gigw_standardized": 300,
+    "actual_gigw_standardized": 0
+  },
+  {
+    "fy": "2026-27",
+    "target_gigw_standardized": 500,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2027-28",
+    "target_gigw_standardized": 500,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2028-29",
+    "target_gigw_standardized": 500,
+    "actual_gigw_standardized": null
+  },
+  {
+    "fy": "2029-30",
+    "target_gigw_standardized": 500,
+    "actual_gigw_standardized": null
+  }
+]

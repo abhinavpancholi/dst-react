@@ -1,0 +1,52 @@
+[
+  {
+    "fy": "2020-21",
+    "target_officers_participated": null,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2021-22",
+    "target_officers_participated": null,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2022-23",
+    "target_officers_participated": null,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2023-24",
+    "target_officers_participated": null,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2024-25",
+    "target_officers_participated": 5,
+    "actual_officers_participated": 4
+  },
+  {
+    "fy": "2025-26",
+    "target_officers_participated": 10,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2026-27",
+    "target_officers_participated": 15,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2027-28",
+    "target_officers_participated": 20,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2028-29",
+    "target_officers_participated": 25,
+    "actual_officers_participated": null
+  },
+  {
+    "fy": "2029-30",
+    "target_officers_participated": 30,
+    "actual_officers_participated": null
+  }
+]

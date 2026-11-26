@@ -1,0 +1,51 @@
+[
+  {
+    "fy": "2023-24",
+    "target_ip_cells": null,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": null,
+    "actual_districts_ip_labs": null
+  },
+  {
+    "fy": "2024-25",
+    "target_ip_cells": 30,
+    "actual_ip_cells": 30,
+    "target_districts_ip_labs": 30,
+    "actual_districts_ip_labs": 30
+  },
+  {
+    "fy": "2025-26",
+    "target_ip_cells": 40,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": 33,
+    "actual_districts_ip_labs": null
+  },
+  {
+    "fy": "2026-27",
+    "target_ip_cells": 50,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": null,
+    "actual_districts_ip_labs": null
+  },
+  {
+    "fy": "2027-28",
+    "target_ip_cells": 60,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": null,
+    "actual_districts_ip_labs": null
+  },
+  {
+    "fy": "2028-29",
+    "target_ip_cells": 70,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": null,
+    "actual_districts_ip_labs": null
+  },
+  {
+    "fy": "2029-30",
+    "target_ip_cells": 80,
+    "actual_ip_cells": null,
+    "target_districts_ip_labs": null,
+    "actual_districts_ip_labs": null
+  }
+]

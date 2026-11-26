@@ -1,0 +1,122 @@
+[
+  {
+    "fy": "2020-21",
+    "half_year": "H1",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2020-21",
+    "half_year": "H2",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2021-22",
+    "half_year": "H1",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2021-22",
+    "half_year": "H2",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2022-23",
+    "half_year": "H1",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2022-23",
+    "half_year": "H2",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2023-24",
+    "half_year": "H1",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2023-24",
+    "half_year": "H2",
+    "target_professionals_upskilled": 0,
+    "actual_professionals_upskilled": 0
+  },
+  {
+    "fy": "2024-25",
+    "half_year": "H1",
+    "target_professionals_upskilled": 500,
+    "actual_professionals_upskilled": 500
+  },
+  {
+    "fy": "2024-25",
+    "half_year": "H2",
+    "target_professionals_upskilled": 1000,
+    "actual_professionals_upskilled": 657
+  },
+  {
+    "fy": "2025-26",
+    "half_year": "H1",
+    "target_professionals_upskilled": 1500,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2025-26",
+    "half_year": "H2",
+    "target_professionals_upskilled": 2000,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2026-27",
+    "half_year": "H1",
+    "target_professionals_upskilled": 2500,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2026-27",
+    "half_year": "H2",
+    "target_professionals_upskilled": 3000,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2027-28",
+    "half_year": "H1",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2027-28",
+    "half_year": "H2",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2028-29",
+    "half_year": "H1",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2028-29",
+    "half_year": "H2",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2029-30",
+    "half_year": "H1",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  },
+  {
+    "fy": "2029-30",
+    "half_year": "H2",
+    "target_professionals_upskilled": null,
+    "actual_professionals_upskilled": null
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "fy": "2023-24",
+    "target_training_modules": 0,
+    "actual_training_modules": 0,
+    "target_officials_trained": 0,
+    "actual_officials_trained": 0,
+    "target_advance_workshops": 0,
+    "actual_advance_workshops": 0
+  },
+  {
+    "fy": "2024-25",
+    "target_training_modules": 1,
+    "actual_training_modules": 1,
+    "target_officials_trained": 1400,
+    "actual_officials_trained": 1400,
+    "target_advance_workshops": 6,
+    "actual_advance_workshops": 6
+  },
+  {
+    "fy": "2025-26",
+    "target_training_modules": 2,
+    "actual_training_modules": 2,
+    "target_officials_trained": 2000,
+    "actual_officials_trained": 1700,
+    "target_advance_workshops": 4,
+    "actual_advance_workshops": 1
+  },
+  {
+    "fy": "2026-27",
+    "target_training_modules": 3,
+    "actual_training_modules": null,
+    "target_officials_trained": 4000,
+    "actual_officials_trained": null,
+    "target_advance_workshops": 8,
+    "actual_advance_workshops": null
+  },
+  {
+    "fy": "2027-28",
+    "target_training_modules": 3,
+    "actual_training_modules": null,
+    "target_officials_trained": 6000,
+    "actual_officials_trained": null,
+    "target_advance_workshops": 12,
+    "actual_advance_workshops": null
+  },
+  {
+    "fy": "2028-29",
+    "target_training_modules": 3,
+    "actual_training_modules": null,
+    "target_officials_trained": 8000,
+    "actual_officials_trained": null,
+    "target_advance_workshops": 16,
+    "actual_advance_workshops": null
+  },
+  {
+    "fy": "2029-30",
+    "target_training_modules": 3,
+    "actual_training_modules": null,
+    "target_officials_trained": 10000,
+    "actual_officials_trained": null,
+    "target_advance_workshops": 20,
+    "actual_advance_workshops": null
+  }
+]

@@ -1,0 +1,1850 @@
+[
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 392,
+    "actual_rural_institutions_connectivity": 392
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 5,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 11,
+    "actual_rural_institutions_connectivity": 11
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 291,
+    "actual_rural_institutions_connectivity": 291
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 944,
+    "actual_rural_institutions_connectivity": 944
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 74,
+    "actual_rural_institutions_connectivity": 74
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 16,
+    "actual_rural_institutions_connectivity": 16
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 107,
+    "actual_rural_institutions_connectivity": 107
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 0,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 50,
+    "actual_rural_institutions_connectivity": 50
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 356,
+    "actual_rural_institutions_connectivity": 356
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 296,
+    "actual_rural_institutions_connectivity": 296
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 18,
+    "actual_rural_institutions_connectivity": 18
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 459,
+    "actual_rural_institutions_connectivity": 459
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 589,
+    "actual_rural_institutions_connectivity": 589
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 677,
+    "actual_rural_institutions_connectivity": 677
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 0,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 7,
+    "actual_rural_institutions_connectivity": 7
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 88,
+    "actual_rural_institutions_connectivity": 88
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 167,
+    "actual_rural_institutions_connectivity": 167
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 476,
+    "actual_rural_institutions_connectivity": 476
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 105,
+    "actual_rural_institutions_connectivity": 105
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 3,
+    "actual_rural_institutions_connectivity": 3
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 241,
+    "actual_rural_institutions_connectivity": 241
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 9,
+    "actual_rural_institutions_connectivity": 9
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 5,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 842,
+    "actual_rural_institutions_connectivity": 842
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 2,
+    "actual_rural_institutions_connectivity": 2
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 622,
+    "actual_rural_institutions_connectivity": 622
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 614,
+    "actual_rural_institutions_connectivity": 614
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 154,
+    "actual_rural_institutions_connectivity": 154
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 88,
+    "actual_rural_institutions_connectivity": 88
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2022-23",
+    "target_rural_institutions_connectivity": 202,
+    "actual_rural_institutions_connectivity": 202
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 405,
+    "actual_rural_institutions_connectivity": 405
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 5,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 14,
+    "actual_rural_institutions_connectivity": 14
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 317,
+    "actual_rural_institutions_connectivity": 317
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 1153,
+    "actual_rural_institutions_connectivity": 1153
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 75,
+    "actual_rural_institutions_connectivity": 75
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 18,
+    "actual_rural_institutions_connectivity": 18
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 115,
+    "actual_rural_institutions_connectivity": 115
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 0,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 55,
+    "actual_rural_institutions_connectivity": 55
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 365,
+    "actual_rural_institutions_connectivity": 365
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 322,
+    "actual_rural_institutions_connectivity": 322
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 19,
+    "actual_rural_institutions_connectivity": 19
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 474,
+    "actual_rural_institutions_connectivity": 474
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 601,
+    "actual_rural_institutions_connectivity": 601
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 699,
+    "actual_rural_institutions_connectivity": 699
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 0,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 7,
+    "actual_rural_institutions_connectivity": 7
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 89,
+    "actual_rural_institutions_connectivity": 89
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 189,
+    "actual_rural_institutions_connectivity": 189
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 500,
+    "actual_rural_institutions_connectivity": 500
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 247,
+    "actual_rural_institutions_connectivity": 247
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 3,
+    "actual_rural_institutions_connectivity": 3
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 273,
+    "actual_rural_institutions_connectivity": 273
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 9,
+    "actual_rural_institutions_connectivity": 9
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 5,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 868,
+    "actual_rural_institutions_connectivity": 868
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 2,
+    "actual_rural_institutions_connectivity": 2
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 642,
+    "actual_rural_institutions_connectivity": 642
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 641,
+    "actual_rural_institutions_connectivity": 641
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 177,
+    "actual_rural_institutions_connectivity": 177
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 92,
+    "actual_rural_institutions_connectivity": 92
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2023-24",
+    "target_rural_institutions_connectivity": 224,
+    "actual_rural_institutions_connectivity": 224
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 288,
+    "actual_rural_institutions_connectivity": 456
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 377,
+    "actual_rural_institutions_connectivity": 6
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 219,
+    "actual_rural_institutions_connectivity": 14
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 203,
+    "actual_rural_institutions_connectivity": 319
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 583,
+    "actual_rural_institutions_connectivity": 1201
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 338,
+    "actual_rural_institutions_connectivity": 75
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 414,
+    "actual_rural_institutions_connectivity": 19
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 113,
+    "actual_rural_institutions_connectivity": 116
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 224,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 61,
+    "actual_rural_institutions_connectivity": 55
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 147,
+    "actual_rural_institutions_connectivity": 374
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 386,
+    "actual_rural_institutions_connectivity": 517
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 180,
+    "actual_rural_institutions_connectivity": 19
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 200,
+    "actual_rural_institutions_connectivity": 487
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 256,
+    "actual_rural_institutions_connectivity": 610
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 299,
+    "actual_rural_institutions_connectivity": 716
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 394,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 327,
+    "actual_rural_institutions_connectivity": 7
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 379,
+    "actual_rural_institutions_connectivity": 102
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 216,
+    "actual_rural_institutions_connectivity": 189
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 212,
+    "actual_rural_institutions_connectivity": 523
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 141,
+    "actual_rural_institutions_connectivity": 326
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 228,
+    "actual_rural_institutions_connectivity": 3
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 316,
+    "actual_rural_institutions_connectivity": 273
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 305,
+    "actual_rural_institutions_connectivity": 9
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 91,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 368,
+    "actual_rural_institutions_connectivity": 875
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 325,
+    "actual_rural_institutions_connectivity": 2
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 339,
+    "actual_rural_institutions_connectivity": 642
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 329,
+    "actual_rural_institutions_connectivity": 661
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 182,
+    "actual_rural_institutions_connectivity": 177
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 332,
+    "actual_rural_institutions_connectivity": 92
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2024-25",
+    "target_rural_institutions_connectivity": 228,
+    "actual_rural_institutions_connectivity": 224
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 480,
+    "actual_rural_institutions_connectivity": 456
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 628,
+    "actual_rural_institutions_connectivity": 6
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 365,
+    "actual_rural_institutions_connectivity": 14
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 338,
+    "actual_rural_institutions_connectivity": 319
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 970,
+    "actual_rural_institutions_connectivity": 1201
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 564,
+    "actual_rural_institutions_connectivity": 75
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 690,
+    "actual_rural_institutions_connectivity": 19
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 188,
+    "actual_rural_institutions_connectivity": 116
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 374,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 102,
+    "actual_rural_institutions_connectivity": 55
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 245,
+    "actual_rural_institutions_connectivity": 376
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 644,
+    "actual_rural_institutions_connectivity": 553
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 300,
+    "actual_rural_institutions_connectivity": 19
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 334,
+    "actual_rural_institutions_connectivity": 487
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 427,
+    "actual_rural_institutions_connectivity": 610
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 498,
+    "actual_rural_institutions_connectivity": 716
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 656,
+    "actual_rural_institutions_connectivity": 0
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 544,
+    "actual_rural_institutions_connectivity": 7
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 632,
+    "actual_rural_institutions_connectivity": 102
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 359,
+    "actual_rural_institutions_connectivity": 189
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 354,
+    "actual_rural_institutions_connectivity": 523
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 234,
+    "actual_rural_institutions_connectivity": 344
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 380,
+    "actual_rural_institutions_connectivity": 3
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 526,
+    "actual_rural_institutions_connectivity": 273
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 508,
+    "actual_rural_institutions_connectivity": 9
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 151,
+    "actual_rural_institutions_connectivity": 5
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 614,
+    "actual_rural_institutions_connectivity": 876
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 542,
+    "actual_rural_institutions_connectivity": 2
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 565,
+    "actual_rural_institutions_connectivity": 642
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 549,
+    "actual_rural_institutions_connectivity": 661
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 304,
+    "actual_rural_institutions_connectivity": 177
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 554,
+    "actual_rural_institutions_connectivity": 92
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2025-26",
+    "target_rural_institutions_connectivity": 381,
+    "actual_rural_institutions_connectivity": 224
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 640,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 838,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 487,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 450,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 1295,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 752,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 920,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 251,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 498,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 136,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 326,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 858,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 400,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 445,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 569,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 664,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 875,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 726,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 843,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 479,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 472,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 312,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 506,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 701,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 677,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 202,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 819,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 723,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 753,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 732,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 405,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 738,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2026-27",
+    "target_rural_institutions_connectivity": 508,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 800,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1047,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 609,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 563,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1617,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 940,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1148,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 314,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 623,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 171,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 408,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1073,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 500,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 556,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 711,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 831,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1093,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 907,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1054,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 599,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 590,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 391,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 633,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 877,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 846,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 252,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 1023,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 904,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 942,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 914,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 507,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 923,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2027-28",
+    "target_rural_institutions_connectivity": 634,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1280,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1676,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 974,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 900,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 2589,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1504,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1839,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 502,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 996,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 273,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 652,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1716,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 800,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 890,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1138,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1329,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1749,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1452,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1686,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 958,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 944,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 625,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1012,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1403,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1354,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 404,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1637,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1446,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1507,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1463,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 811,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1476,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2028-29",
+    "target_rural_institutions_connectivity": 1015,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1440,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1885,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1096,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1013,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 2912,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1692,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 2068,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 565,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1121,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 307,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 734,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1931,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 900,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1001,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1280,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1495,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1968,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1633,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1897,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1078,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1062,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 703,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1139,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1578,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1523,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 454,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1842,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1627,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1695,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1646,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 912,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1661,
+    "actual_rural_institutions_connectivity": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2029-30",
+    "target_rural_institutions_connectivity": 1142,
+    "actual_rural_institutions_connectivity": null
+  }
+]

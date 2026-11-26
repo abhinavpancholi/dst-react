@@ -1,0 +1,1784 @@
+[
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2024-25",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2025-26",
+    "target_connected_gp": null,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": 100
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2026-27",
+    "target_connected_gp": 161,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2026-27",
+    "target_connected_gp": 211,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2026-27",
+    "target_connected_gp": 121,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2026-27",
+    "target_connected_gp": 111,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2026-27",
+    "target_connected_gp": 331,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2026-27",
+    "target_connected_gp": 190,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2026-27",
+    "target_connected_gp": 233,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2026-27",
+    "target_connected_gp": 59,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2026-27",
+    "target_connected_gp": 123,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2026-27",
+    "target_connected_gp": 29,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2026-27",
+    "target_connected_gp": 78,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2026-27",
+    "target_connected_gp": 217,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2026-27",
+    "target_connected_gp": 98,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2026-27",
+    "target_connected_gp": 109,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2026-27",
+    "target_connected_gp": 142,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2026-27",
+    "target_connected_gp": 167,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2026-27",
+    "target_connected_gp": 221,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2026-27",
+    "target_connected_gp": 183,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2026-27",
+    "target_connected_gp": 213,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2026-27",
+    "target_connected_gp": 118,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2026-27",
+    "target_connected_gp": 117,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2026-27",
+    "target_connected_gp": 75,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2026-27",
+    "target_connected_gp": 126,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2026-27",
+    "target_connected_gp": 177,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2026-27",
+    "target_connected_gp": 170,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2026-27",
+    "target_connected_gp": 46,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2026-27",
+    "target_connected_gp": 207,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2026-27",
+    "target_connected_gp": 182,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2026-27",
+    "target_connected_gp": 190,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2026-27",
+    "target_connected_gp": 184,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2026-27",
+    "target_connected_gp": 99,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2026-27",
+    "target_connected_gp": 186,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2026-27",
+    "target_connected_gp": 126,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2027-28",
+    "target_connected_gp": 321,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2027-28",
+    "target_connected_gp": 424,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2027-28",
+    "target_connected_gp": 241,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2027-28",
+    "target_connected_gp": 222,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2027-28",
+    "target_connected_gp": 663,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2027-28",
+    "target_connected_gp": 379,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2027-28",
+    "target_connected_gp": 466,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2027-28",
+    "target_connected_gp": 117,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2027-28",
+    "target_connected_gp": 247,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2027-28",
+    "target_connected_gp": 57,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2027-28",
+    "target_connected_gp": 157,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2027-28",
+    "target_connected_gp": 434,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2027-28",
+    "target_connected_gp": 195,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2027-28",
+    "target_connected_gp": 219,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2027-28",
+    "target_connected_gp": 284,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2027-28",
+    "target_connected_gp": 334,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2027-28",
+    "target_connected_gp": 443,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2027-28",
+    "target_connected_gp": 366,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2027-28",
+    "target_connected_gp": 426,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2027-28",
+    "target_connected_gp": 237,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2027-28",
+    "target_connected_gp": 233,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2027-28",
+    "target_connected_gp": 150,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2027-28",
+    "target_connected_gp": 251,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2027-28",
+    "target_connected_gp": 353,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2027-28",
+    "target_connected_gp": 340,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2027-28",
+    "target_connected_gp": 92,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2027-28",
+    "target_connected_gp": 414,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2027-28",
+    "target_connected_gp": 365,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2027-28",
+    "target_connected_gp": 379,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2027-28",
+    "target_connected_gp": 369,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2027-28",
+    "target_connected_gp": 198,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2027-28",
+    "target_connected_gp": 372,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2027-28",
+    "target_connected_gp": 252,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2028-29",
+    "target_connected_gp": 449,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2028-29",
+    "target_connected_gp": 594,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2028-29",
+    "target_connected_gp": 337,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2028-29",
+    "target_connected_gp": 310,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2028-29",
+    "target_connected_gp": 930,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2028-29",
+    "target_connected_gp": 531,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2028-29",
+    "target_connected_gp": 655,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2028-29",
+    "target_connected_gp": 164,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2028-29",
+    "target_connected_gp": 345,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2028-29",
+    "target_connected_gp": 80,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2028-29",
+    "target_connected_gp": 219,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2028-29",
+    "target_connected_gp": 609,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2028-29",
+    "target_connected_gp": 273,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2028-29",
+    "target_connected_gp": 306,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2028-29",
+    "target_connected_gp": 397,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2028-29",
+    "target_connected_gp": 467,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2028-29",
+    "target_connected_gp": 621,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2028-29",
+    "target_connected_gp": 512,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2028-29",
+    "target_connected_gp": 598,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2028-29",
+    "target_connected_gp": 331,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2028-29",
+    "target_connected_gp": 326,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2028-29",
+    "target_connected_gp": 209,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2028-29",
+    "target_connected_gp": 351,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2028-29",
+    "target_connected_gp": 494,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2028-29",
+    "target_connected_gp": 476,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2028-29",
+    "target_connected_gp": 128,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2028-29",
+    "target_connected_gp": 580,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2028-29",
+    "target_connected_gp": 510,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2028-29",
+    "target_connected_gp": 532,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2028-29",
+    "target_connected_gp": 516,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2028-29",
+    "target_connected_gp": 277,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2028-29",
+    "target_connected_gp": 521,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2028-29",
+    "target_connected_gp": 352,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AHMADABAD",
+    "district_code": "438",
+    "fy": "2029-30",
+    "target_connected_gp": 449,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "AMRELI",
+    "district_code": "439",
+    "fy": "2029-30",
+    "target_connected_gp": 594,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ANAND",
+    "district_code": "440",
+    "fy": "2029-30",
+    "target_connected_gp": 337,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "ARVALLI",
+    "district_code": "672",
+    "fy": "2029-30",
+    "target_connected_gp": 310,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BANAS KANTHA",
+    "district_code": "441",
+    "fy": "2029-30",
+    "target_connected_gp": 930,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHARUCH",
+    "district_code": "442",
+    "fy": "2029-30",
+    "target_connected_gp": 531,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BHAVNAGAR",
+    "district_code": "443",
+    "fy": "2029-30",
+    "target_connected_gp": 655,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "BOTAD",
+    "district_code": "676",
+    "fy": "2029-30",
+    "target_connected_gp": 164,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "CHHOTAUDEPUR",
+    "district_code": "668",
+    "fy": "2029-30",
+    "target_connected_gp": 345,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DANG",
+    "district_code": "444",
+    "fy": "2029-30",
+    "target_connected_gp": 80,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DEVBHUMI DWARKA",
+    "district_code": "674",
+    "fy": "2029-30",
+    "target_connected_gp": 219,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "DOHAD",
+    "district_code": "445",
+    "fy": "2029-30",
+    "target_connected_gp": 609,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GANDHINAGAR",
+    "district_code": "446",
+    "fy": "2029-30",
+    "target_connected_gp": 273,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "GIR SOMNATH",
+    "district_code": "675",
+    "fy": "2029-30",
+    "target_connected_gp": 306,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JAMNAGAR",
+    "district_code": "447",
+    "fy": "2029-30",
+    "target_connected_gp": 397,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "JUNAGADH",
+    "district_code": "448",
+    "fy": "2029-30",
+    "target_connected_gp": 467,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KACHCHH",
+    "district_code": "449",
+    "fy": "2029-30",
+    "target_connected_gp": 621,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "KHEDA",
+    "district_code": "450",
+    "fy": "2029-30",
+    "target_connected_gp": 512,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MAHESANA",
+    "district_code": "451",
+    "fy": "2029-30",
+    "target_connected_gp": 598,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "Mahisagar",
+    "district_code": "669",
+    "fy": "2029-30",
+    "target_connected_gp": 331,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "MORBI",
+    "district_code": "673",
+    "fy": "2029-30",
+    "target_connected_gp": 326,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NARMADA",
+    "district_code": "452",
+    "fy": "2029-30",
+    "target_connected_gp": 209,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "NAVSARI",
+    "district_code": "453",
+    "fy": "2029-30",
+    "target_connected_gp": 351,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PANCH MAHALS",
+    "district_code": "454",
+    "fy": "2029-30",
+    "target_connected_gp": 494,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PATAN",
+    "district_code": "455",
+    "fy": "2029-30",
+    "target_connected_gp": 476,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "PORBANDAR",
+    "district_code": "456",
+    "fy": "2029-30",
+    "target_connected_gp": 128,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "RAJKOT",
+    "district_code": "457",
+    "fy": "2029-30",
+    "target_connected_gp": 580,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SABAR KANTHA",
+    "district_code": "458",
+    "fy": "2029-30",
+    "target_connected_gp": 510,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURAT",
+    "district_code": "459",
+    "fy": "2029-30",
+    "target_connected_gp": 532,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "SURENDRANAGAR",
+    "district_code": "460",
+    "fy": "2029-30",
+    "target_connected_gp": 516,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "TAPI",
+    "district_code": "641",
+    "fy": "2029-30",
+    "target_connected_gp": 277,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VADODARA",
+    "district_code": "461",
+    "fy": "2029-30",
+    "target_connected_gp": 521,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  },
+  {
+    "district_name": "VALSAD",
+    "district_code": "462",
+    "fy": "2029-30",
+    "target_connected_gp": 352,
+    "actual_connected_gp": null,
+    "target_network_speed_mbps": 1000,
+    "actual_network_speed_mbps": null
+  }
+]

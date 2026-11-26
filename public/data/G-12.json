@@ -1,0 +1,52 @@
+[
+  {
+    "fy": "2020-21",
+    "target_databases_integrated": null,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2021-22",
+    "target_databases_integrated": null,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2022-23",
+    "target_databases_integrated": null,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2023-24",
+    "target_databases_integrated": null,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2024-25",
+    "target_databases_integrated": null,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2025-26",
+    "target_databases_integrated": 10,
+    "actual_databases_integrated": 0
+  },
+  {
+    "fy": "2026-27",
+    "target_databases_integrated": 15,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2027-28",
+    "target_databases_integrated": 20,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2028-29",
+    "target_databases_integrated": 25,
+    "actual_databases_integrated": null
+  },
+  {
+    "fy": "2029-30",
+    "target_databases_integrated": 30,
+    "actual_databases_integrated": null
+  }
+]
